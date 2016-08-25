@@ -37,3 +37,13 @@ https://mega.nz/#F!XtZyxY7J!e_0cVVO32ZP7x8F1U5FBcA
 
 
 Que los disfrutes
+
+
+
+**Todo el material que subí es gratis pero si gustas hacer alguna donación será bien recibida ya que toma mucho tiempo subir todo.**
+
+**https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=F2XHNNLAGWDG8**
+
+**Muchas Gracias y que lo disfruten**
+
+**salu2**
