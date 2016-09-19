@@ -12,7 +12,7 @@ https://mega.nz/#F!xd8ThDKK!-jS2jro57ODMi44TU2CmKw
 
 https://mega.nz/#F!mckVTShQ!NeqxJ3Gvr9FuOoZHd1-AgQ
 
-https://mega.nz/#F!j5wA0ZTR!WksdnclU3viw3JDCKtPidg
+
 
 Links CCNA 200-125
 
