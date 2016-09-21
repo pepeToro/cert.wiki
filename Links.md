@@ -13,11 +13,14 @@ https://mega.nz/#F!xd8ThDKK!-jS2jro57ODMi44TU2CmKw
 https://mega.nz/#F!mckVTShQ!NeqxJ3Gvr9FuOoZHd1-AgQ
 
 
-
 Links CCNA 200-125
 
+***Ebook***
 https://mega.nz/#F!TkpyCALS!L2FyVtMdOnBuNtczA0_lEQ
-https://mega.nz/#F!6Ycj2ZZZ!Hs6N6GAKH4GflMr8whHPqg
+
+***VideoTutos***
+https://mega.nz/#F!jdNU0ZZD!AbIBjAuHmYtFdOTRg7nwUw (ENI 1)
+https://mega.nz/#F!GVQAHZoJ!sNQxvs4jwfN2QiGYcvzzFg (ENI2)
 
 
 Emulador UNETLAB
