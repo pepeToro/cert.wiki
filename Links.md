@@ -15,10 +15,12 @@ https://mega.nz/#F!mckVTShQ!NeqxJ3Gvr9FuOoZHd1-AgQ
 
 Links CCNA 200-125
 
-***Ebook***\n
+***Ebook***
+
 https://mega.nz/#F!TkpyCALS!L2FyVtMdOnBuNtczA0_lEQ
 
 ***VideoTutos***
+
 https://mega.nz/#F!jdNU0ZZD!AbIBjAuHmYtFdOTRg7nwUw (ENI 1)
 https://mega.nz/#F!GVQAHZoJ!sNQxvs4jwfN2QiGYcvzzFg (ENI2)
 
