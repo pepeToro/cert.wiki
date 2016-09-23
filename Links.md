@@ -24,6 +24,16 @@ https://mega.nz/#F!TkpyCALS!L2FyVtMdOnBuNtczA0_lEQ
 https://mega.nz/#F!jdNU0ZZD!AbIBjAuHmYtFdOTRg7nwUw (ENI 1)
 https://mega.nz/#F!GVQAHZoJ!sNQxvs4jwfN2QiGYcvzzFg (ENI2)
 
+cbtnuggets
+
+PART 1 - https://mega.nz/#!FJEnnTzI!yLcYEgQhrwI_m19YblXxvru9vyUxZkF-NgA81MhRnhs
+PART 2 - https://mega.nz/#!xENigATZ!XjI_JfYSlehjVCaNXQ6N_jvMdJqsFXr6oTZJ7renqWQ
+PART 3 - https://mega.nz/#!RAUmCIKa!qj2eBpWAKCMIFqpF5TGF9jZT89hcVOXMoWJKKBxP0KU
+PART 4 - https://mega.nz/#!5ZEHFLKC!QhrJJ7-9jsWG_ocfpxnBtGjDq2pQvfn2npLCl_qHcDA
+PART 5 - https://mega.nz/#!YQF1AA4Q!8MUClxuOSBIQ0PI6cNcPNtuGVEMdQDO15fILxq2WfVs
+PART 6 - https://mega.nz/#!4F0BXLKL!QjPclXR-ZNgvEckYYIJrgAGKeSkaIKxG_vW-pSoODdg
+
+
 
 Emulador UNETLAB
 
