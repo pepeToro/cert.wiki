@@ -4,9 +4,6 @@ Hola,
 
 ya que son muchos links he decidido crear este pequeño wiki, donde iré actualizando los links y de esta forma solo les envio un unico link
 
-Hola, aqui te los dejo.
-
-suerte
 
 **Links CCNA 200-120**
 
