@@ -28,10 +28,15 @@ https://mega.nz/#F!GVQAHZoJ!sNQxvs4jwfN2QiGYcvzzFg (ENI2)
 cbtnuggets
 
 PART 1 - https://mega.nz/#!FJEnnTzI!yLcYEgQhrwI_m19YblXxvru9vyUxZkF-NgA81MhRnhs
+
 PART 2 - https://mega.nz/#!xENigATZ!XjI_JfYSlehjVCaNXQ6N_jvMdJqsFXr6oTZJ7renqWQ
+
 PART 3 - https://mega.nz/#!RAUmCIKa!qj2eBpWAKCMIFqpF5TGF9jZT89hcVOXMoWJKKBxP0KU
+
 PART 4 - https://mega.nz/#!5ZEHFLKC!QhrJJ7-9jsWG_ocfpxnBtGjDq2pQvfn2npLCl_qHcDA
+
 PART 5 - https://mega.nz/#!YQF1AA4Q!8MUClxuOSBIQ0PI6cNcPNtuGVEMdQDO15fILxq2WfVs
+
 PART 6 - https://mega.nz/#!4F0BXLKL!QjPclXR-ZNgvEckYYIJrgAGKeSkaIKxG_vW-pSoODdg
 
 
@@ -58,29 +63,48 @@ https://mega.nz/#F!XtZyxY7J!e_0cVVO32ZP7x8F1U5FBcA
 
 CEH v9
 http://www5.zippyshare.com/v/DHevrNCm/file.html
+
 http://www5.zippyshare.com/v/PUiJYnR5/file.html
+
 http://www5.zippyshare.com/v/auFHlRk9/file.html
+
 http://www5.zippyshare.com/v/nWYnEkbf/file.html
+
 http://www5.zippyshare.com/v/RBNHO7zQ/file.html
+
 http://www5.zippyshare.com/v/tfCsboBl/file.html
+
 http://www5.zippyshare.com/v/TL3oPUHf/file.html
+
 http://www5.zippyshare.com/v/VrJUKQWY/file.html
+
 http://www5.zippyshare.com/v/9pwUn7ZV/file.html
+
 http://www5.zippyshare.com/v/8Zw7w1fB/file.html
+
 http://www5.zippyshare.com/v/5kZXbLye/file.html
+
 http://www5.zippyshare.com/v/BiUTbvWo/file.html
+
 http://www5.zippyshare.com/v/DtXUp8RV/file.html
+
 http://www5.zippyshare.com/v/cgvv2uH7/file.html
+
 http://www5.zippyshare.com/v/fN5hhcLg/file.html
+
 http://www5.zippyshare.com/v/VxkWYagJ/file.html
+
 http://www5.zippyshare.com/v/2f0ckSHS/file.html
+
 http://www5.zippyshare.com/v/XywVc7CG/file.html
+
 http://www5.zippyshare.com/v/Q0FIILem/file.html
+
 http://www5.zippyshare.com/v/bz7vCLiU/file.html
+
 http://www5.zippyshare.com/v/KkRPgjNK/file.html
+
 http://www5.zippyshare.com/v/HLE5z0q5/file.html
-
-
 
 **Todo el material que subí es gratis pero si gustas hacer alguna donación será bien recibida ya que toma mucho tiempo subir todo.**
 
