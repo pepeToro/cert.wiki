@@ -48,6 +48,7 @@ http://www.unetlab.com/download/index.html
 Una vez que lo descarguen y lo ejecuten con vmware deben actualizarlo:
 
 apt-get update
+
 apt-get install unetlab
 
 y tendrán la ultima versión
