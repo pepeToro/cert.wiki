@@ -1,3 +1,5 @@
+**ULTIMA MODIFICACIÓN: 27-09-2016**
+
 Hola,
 
 ya que son muchos links he decidido crear este pequeño wiki, donde iré actualizando los links y de esta forma solo les envio un unico link
@@ -6,26 +8,26 @@ Hola, aqui te los dejo.
 
 suerte
 
-Links CCNA 200-120
+**Links CCNA 200-120**
 
 https://mega.nz/#F!xd8ThDKK!-jS2jro57ODMi44TU2CmKw
 
 https://mega.nz/#F!mckVTShQ!NeqxJ3Gvr9FuOoZHd1-AgQ
 
 
-Links CCNA 200-125
+**Links CCNA 200-125**
 
-***Ebook***
+*****Ebook*****
 
 https://mega.nz/#F!TkpyCALS!L2FyVtMdOnBuNtczA0_lEQ
 
-***VideoTutos***
+*****VideoTutos*****
 
-https://mega.nz/#F!jdNU0ZZD!AbIBjAuHmYtFdOTRg7nwUw (ENI 1)
+https://mega.nz/#F!jdNU0ZZD!AbIBjAuHmYtFdOTRg7nwUw **(ENI 1)**
 
-https://mega.nz/#F!GVQAHZoJ!sNQxvs4jwfN2QiGYcvzzFg (ENI2)
+https://mega.nz/#F!GVQAHZoJ!sNQxvs4jwfN2QiGYcvzzFg **(ENI2)**
 
-cbtnuggets
+**cbtnuggets**
 
 PART 1 - https://mega.nz/#!FJEnnTzI!yLcYEgQhrwI_m19YblXxvru9vyUxZkF-NgA81MhRnhs
 
@@ -40,8 +42,7 @@ PART 5 - https://mega.nz/#!YQF1AA4Q!8MUClxuOSBIQ0PI6cNcPNtuGVEMdQDO15fILxq2WfVs
 PART 6 - https://mega.nz/#!4F0BXLKL!QjPclXR-ZNgvEckYYIJrgAGKeSkaIKxG_vW-pSoODdg
 
 
-
-Emulador UNETLAB
+**Emulador UNETLAB**
 
 http://www.unetlab.com/download/index.html
 
@@ -53,22 +54,31 @@ apt-get install unetlab
 
 y tendrán la ultima versión
 
-VMWARE
+**VMWARE**
 
 http://www.intercambiosvirtuales.org/software/vmware-workstation-12-pro-multiples-sistemas-operativos-ejecutandose-en-tu-ordenador
 
+**GNS3**
 
-Cisco iOSv and Images for UNL and GNS3 (Avanzado)
+Si están empezando tal vez les conviene mas GNS3 ya que es mas sencillo de usar a comparacion con unetlab
 
-Estas imagenes son las que van a usar en unetlab o GNS3
+https://www.gns3.com/
+
+una vez instalado usen las imagenes que están acontinuación
+
+
+**Cisco iOSv and Images for UNL and GNS3 (Avanzado)**
+
+**Estas imagenes son las que van a usar en unetlab o GNS3**
 
 https://mega.nz/#F!q0RwGbBR!CSzvGIPckXJKrnhW-xQZLg
 
-Links CCNA Security 210-260
+
+**Links CCNA Security 210-260**
 
 https://mega.nz/#F!XtZyxY7J!e_0cVVO32ZP7x8F1U5FBcA
 
-CEH v9
+**CEH v9**
 
 http://www5.zippyshare.com/v/DHevrNCm/file.html
 
