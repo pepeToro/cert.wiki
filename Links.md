@@ -37,13 +37,18 @@ PART 6 - https://mega.nz/#!4F0BXLKL!QjPclXR-ZNgvEckYYIJrgAGKeSkaIKxG_vW-pSoODdg
 
 Emulador UNETLAB
 
-https://mega.nz/#F!C45DWCxA!X4YJq-kKKeytiofLa7ZBbA
+http://www.unetlab.com/download/index.html
 
-password: Unl12-XCC
+Una vez que lo descarguen y lo ejecuten con vmware deben actualizarlo:
+
+apt-get update
+apt-get install unetlab
+
+y tendrán la ultima versión
 
 
 Cisco iOSv and Images for UNL and GNS3 (Avanzado)
-
+Estas imagenes son las que van a usar en unetlab o GNS3
 https://mega.nz/#F!q0RwGbBR!CSzvGIPckXJKrnhW-xQZLg
 
 Links CCNA Security 210-260
