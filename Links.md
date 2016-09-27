@@ -52,6 +52,9 @@ apt-get install unetlab
 
 y tendrán la ultima versión
 
+VMWARE
+http://www.intercambiosvirtuales.org/software/vmware-workstation-12-pro-multiples-sistemas-operativos-ejecutandose-en-tu-ordenador
+
 
 Cisco iOSv and Images for UNL and GNS3 (Avanzado)
 Estas imagenes son las que van a usar en unetlab o GNS3
