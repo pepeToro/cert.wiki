@@ -53,11 +53,14 @@ apt-get install unetlab
 y tendrán la ultima versión
 
 VMWARE
+
 http://www.intercambiosvirtuales.org/software/vmware-workstation-12-pro-multiples-sistemas-operativos-ejecutandose-en-tu-ordenador
 
 
 Cisco iOSv and Images for UNL and GNS3 (Avanzado)
+
 Estas imagenes son las que van a usar en unetlab o GNS3
+
 https://mega.nz/#F!q0RwGbBR!CSzvGIPckXJKrnhW-xQZLg
 
 Links CCNA Security 210-260
@@ -65,6 +68,7 @@ Links CCNA Security 210-260
 https://mega.nz/#F!XtZyxY7J!e_0cVVO32ZP7x8F1U5FBcA
 
 CEH v9
+
 http://www5.zippyshare.com/v/DHevrNCm/file.html
 
 http://www5.zippyshare.com/v/PUiJYnR5/file.html
