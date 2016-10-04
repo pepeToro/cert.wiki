@@ -11,6 +11,10 @@ https://mega.nz/#F!xd8ThDKK!-jS2jro57ODMi44TU2CmKw
 
 https://mega.nz/#F!mckVTShQ!NeqxJ3Gvr9FuOoZHd1-AgQ
 
+**VIDEOTUTOS**
+
+https://mega.nz/#F!mckVTShQ!NeqxJ3Gvr9FuOoZHd1-AgQ
+
 
 **Links CCNA 200-125**
 
