@@ -30,17 +30,19 @@ https://mega.nz/#F!GVQAHZoJ!sNQxvs4jwfN2QiGYcvzzFg **(ENI2)**
 
 **cbtnuggets**
 
-PART 1 - https://mega.nz/#!FJEnnTzI!yLcYEgQhrwI_m19YblXxvru9vyUxZkF-NgA81MhRnhs
+PART 1 - https://mega.nz/#!sJ1mmQ6J!6luNCxjMLrWMgytiNK6zdmDQQkxbJoZ6dpaue0ImabY
 
-PART 2 - https://mega.nz/#!xENigATZ!XjI_JfYSlehjVCaNXQ6N_jvMdJqsFXr6oTZJ7renqWQ
+PART 2 - https://mega.nz/#!kclHhTRY!GvZsh7xOah6vAYZ8uBYmb84PXcP0vdnTtvw5iyjG-ZI
 
-PART 3 - https://mega.nz/#!RAUmCIKa!qj2eBpWAKCMIFqpF5TGF9jZT89hcVOXMoWJKKBxP0KU
+PART 3 - https://mega.nz/#!wUFVXBaI!86L6lreA2icrXjbTNm8mTk3Yisfk3TN3GcqDwDhVNbo
 
-PART 4 - https://mega.nz/#!5ZEHFLKC!QhrJJ7-9jsWG_ocfpxnBtGjDq2pQvfn2npLCl_qHcDA
+PART 4 - https://mega.nz/#!wYNEBQiQ!Jf-TwonBilHHBOWrphYh8EudhThCdwxq9C4jG8ahSgU
 
-PART 5 - https://mega.nz/#!YQF1AA4Q!8MUClxuOSBIQ0PI6cNcPNtuGVEMdQDO15fILxq2WfVs
+PART 5 - https://mega.nz/#!MR8URTiT!THEfM_GuLiVo5DiBb59QRW2NZGjtlVh8-EXcPrONzJ4
 
-PART 6 - https://mega.nz/#!4F0BXLKL!QjPclXR-ZNgvEckYYIJrgAGKeSkaIKxG_vW-pSoODdg
+PART 6 - https://mega.nz/#!lF0EEKCA!P316onJBLRuRVeCXwRs5UPJEggp_xj5djT9WJSyy8iE
+
+PART 7 - https://mega.nz/#!1JsiGJBb!BEYwjO0WPJNmxXqzFxm-apuv0vdKryAtdTrlbOEMgDw
 
 
 **Emulador UNETLAB**
