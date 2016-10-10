@@ -1,4 +1,4 @@
-**ULTIMA MODIFICACIÓN: 27-09-2016**
+**ULTIMA MODIFICACIÓN: 10-10-2016**
 
 Hola,
 
@@ -30,19 +30,17 @@ https://mega.nz/#F!GVQAHZoJ!sNQxvs4jwfN2QiGYcvzzFg **(ENI2)**
 
 **cbtnuggets**
 
-PART 1 - https://mega.nz/#!sJ1mmQ6J!6luNCxjMLrWMgytiNK6zdmDQQkxbJoZ6dpaue0ImabY
+https://mega.nz/#F!wtd0kIyQ!NzE044yM123thnmOYd9ooA
 
-PART 2 - https://mega.nz/#!kclHhTRY!GvZsh7xOah6vAYZ8uBYmb84PXcP0vdnTtvw5iyjG-ZI
+ITPro.TV Cisco CCENT 100-105
 
-PART 3 - https://mega.nz/#!wUFVXBaI!86L6lreA2icrXjbTNm8mTk3Yisfk3TN3GcqDwDhVNbo
+https://mega.nz/#F!HtgX1R5A!paKEJ4yvsQ8RpSrI-Lrj1Q
 
-PART 4 - https://mega.nz/#!wYNEBQiQ!Jf-TwonBilHHBOWrphYh8EudhThCdwxq9C4jG8ahSgU
 
-PART 5 - https://mega.nz/#!MR8URTiT!THEfM_GuLiVo5DiBb59QRW2NZGjtlVh8-EXcPrONzJ4
+Pluralsight Cisco CCENT 100-105
 
-PART 6 - https://mega.nz/#!lF0EEKCA!P316onJBLRuRVeCXwRs5UPJEggp_xj5djT9WJSyy8iE
 
-PART 7 - https://mega.nz/#!1JsiGJBb!BEYwjO0WPJNmxXqzFxm-apuv0vdKryAtdTrlbOEMgDw
+https://mega.nz/#F!7x4yzQYJ!-JiOLI6GSAiV1evxhO4XrQ
 
 
 **Emulador UNETLAB**
