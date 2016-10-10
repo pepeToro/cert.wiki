@@ -49,7 +49,9 @@ GNS3: https://github.com/GNS3/gns3-gui/releases/download/v1.5.2/GNS3-1.5.2-all-i
 
 VM: https://github.com/GNS3/gns3-gui/releases/download/v1.5.2/GNS3.VM.VMware.Workstation.1.5.2.zip
 
-y estás son las imagenes para que lo tengan super equipado
+y estás son las imagenes para que lo tengan super equipado:
+
+Images: https://mega.nz/#F!7hpSDRbJ!z-9hfFFVxOjFgQuoNmmDlg
 
 /opt/gns3/images/QEMU/vios-adventerprisek9-m.vmdk.SPA.156-2.T
 
