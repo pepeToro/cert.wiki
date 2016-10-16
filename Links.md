@@ -44,7 +44,7 @@ https://mega.nz/#F!HtgX1R5A!paKEJ4yvsQ8RpSrI-Lrj1Q
 
 https://mega.nz/#F!uhhSTTxZ!alrAk8WFk9jDkpnswEtYlw
 
-Pluralsight Cisco CCENT 100-105
+**Pluralsight Cisco CCENT 100-105**
 
 
 https://mega.nz/#F!7x4yzQYJ!-JiOLI6GSAiV1evxhO4XrQ
