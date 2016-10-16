@@ -24,7 +24,7 @@ https://mega.nz/#F!TkpyCALS!L2FyVtMdOnBuNtczA0_lEQ
 
 **CiscoPress CCNA Routing and Switching Portable Command Guide (2016)**
 
-http://www102.zippyshare.com/v/NQcNXCeD/file.html{
+http://www102.zippyshare.com/v/NQcNXCeD/file.html
 
 *****VideoTutos*****
 
