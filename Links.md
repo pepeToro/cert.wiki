@@ -92,11 +92,19 @@ http://www.unetlab.com/download/index.html
 
 Una vez que lo descarguen y lo ejecuten con vmware deben actualizarlo:
 
+**user:password**
+
+root:unl
+
 apt-get update
 
 apt-get install unetlab
 
 y tendrán la ultima versión
+
+abren su navegador y pegan la ip que configuraron y el user:pass es:
+
+admin:unl
 
 **UNETLAB CON IMAGENES**
 
