@@ -1,4 +1,4 @@
-**ULTIMA MODIFICACIÓN: 10-10-2016**
+**ULTIMA MODIFICACIÓN: 15-10-2016**
 
 Hola,
 
@@ -22,6 +22,10 @@ https://mega.nz/#F!mckVTShQ!NeqxJ3Gvr9FuOoZHd1-AgQ
 
 https://mega.nz/#F!TkpyCALS!L2FyVtMdOnBuNtczA0_lEQ
 
+**CiscoPress CCNA Routing and Switching Portable Command Guide (2016)**
+
+http://www102.zippyshare.com/v/NQcNXCeD/file.html{
+
 *****VideoTutos*****
 
 https://mega.nz/#F!jdNU0ZZD!AbIBjAuHmYtFdOTRg7nwUw **(ENI 1)**
@@ -36,6 +40,9 @@ https://mega.nz/#F!wtd0kIyQ!NzE044yM123thnmOYd9ooA
 
 https://mega.nz/#F!HtgX1R5A!paKEJ4yvsQ8RpSrI-Lrj1Q
 
+**ITPro.TV Cisco CCNA 200-105**
+
+https://mega.nz/#F!uhhSTTxZ!alrAk8WFk9jDkpnswEtYlw
 
 Pluralsight Cisco CCENT 100-105
 
