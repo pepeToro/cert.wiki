@@ -4,6 +4,12 @@ Hola,
 
 ya que son muchos links he decidido crear este pequeño wiki, donde iré actualizando los links y de esta forma solo les envio un unico link
 
+Todo el material que subí es gratis pero si gustas hacer alguna donación será bien recibida ya que toma mucho tiempo subir todo.
+
+https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=F2XHNNLAGWDG8
+
+Muchas Gracias y que lo disfruten
+
 
 **Links CCNA 200-120**
 
