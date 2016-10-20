@@ -56,8 +56,16 @@ https://mega.nz/#F!uhhSTTxZ!alrAk8WFk9jDkpnswEtYlw
 
 **Pluralsight Cisco CCENT 100-105**
 
-
 https://mega.nz/#F!7x4yzQYJ!-JiOLI6GSAiV1evxhO4XrQ
+
+**Curso gratis en UDEMY por sikander**
+**Udemy - CCNAx 200-125 Routing and Switching**
+
+un muy buen maestro, solo creen una cuenta y agreguenlo, es gratis
+
+https://www.udemy.com/newccnax-200-120/
+
+
 
 
 **Emulador GNS3 Y  VM**
