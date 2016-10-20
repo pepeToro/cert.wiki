@@ -65,8 +65,9 @@ un muy buen maestro, solo creen una cuenta y agreguenlo, es gratis
 
 https://www.udemy.com/newccnax-200-120/
 
+**Lynda ICND1 100-105 Video Course - Instructor Todd Lammle**
 
-
+https://mega.nz/#F!ilsERBDZ!0ckzyV6X8N32b-o17914vA
 
 **Emulador GNS3 Y  VM**
 
