@@ -2,7 +2,7 @@
 
 Hola,
 
-ya que son muchos links he decidido crear este pequeño wiki, donde iré actualizando los links y de esta forma solo les envio un unico link
+ya que son muchos links he decidido crear este pequeño git, donde iré actualizando los links y de esta forma solo les envio un unico link
 
 **Todo el material que subí es gratis pero si gustas hacer alguna donación será bien recibida ya que toma mucho tiempo subir todo.**
 
@@ -118,13 +118,6 @@ y tendrán la ultima versión
 abren su navegador y pegan la ip que configuraron y el user:pass es:
 
 admin:unl
-
-**UNETLAB CON IMAGENES**
-
-https://mega.nz/#F!q0RwGbBR!CSzvGIPckXJKrnhW-xQZLg!38o0AY7B
-
-UNL lite archive password:
-Unl12-XCC
 
 **VMWARE**
 
