@@ -1,4 +1,4 @@
-**ULTIMA MODIFICACIÓN: 20-10-2016**
+**ULTIMA MODIFICACIÓN: 18-11-2016**
 
 Hola,
 
@@ -38,9 +38,18 @@ http://www102.zippyshare.com/v/NQcNXCeD/file.html
 
 *****VideoTutos*****
 
-https://mega.nz/#F!jdNU0ZZD!AbIBjAuHmYtFdOTRg7nwUw **(ENI 1)**
+https://mega.nz/#F!jdNU0ZZD!AbIBjAuHmYtFdOTRg7nwUw **(ENI 1) TARDARÉ EN RESUBIRLO**
 
 https://mega.nz/#F!GVQAHZoJ!sNQxvs4jwfN2QiGYcvzzFg **(ENI2)**
+
+**CiscoPress CCENT ICND1 100-105**
+
+https://mega.nz/#F!iZQ33CYC!zXyJS4CZoKUl2H6fa3wacw
+
+**CiscoPress CCNA ICND2 200-105**
+
+https://mega.nz/#F!qBw0yTrK!fwmDk_3NmVM5-DDi3Xqswg
+
 
 **cbtnuggets**
 
