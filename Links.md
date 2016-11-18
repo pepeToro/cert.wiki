@@ -51,6 +51,10 @@ https://mega.nz/#F!iZQ33CYC!zXyJS4CZoKUl2H6fa3wacw
 https://mega.nz/#F!qBw0yTrK!fwmDk_3NmVM5-DDi3Xqswg
 
 
+**Udemy CCNA 2016 200-125 Video Boot Camp with Chris Bryant**
+
+https://mega.nz/#F!G1B2iJRS!wVFK9QhwU0Nfpsx0sccYPw
+
 **cbtnuggets**
 
 https://mega.nz/#F!wtd0kIyQ!NzE044yM123thnmOYd9ooA
