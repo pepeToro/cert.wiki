@@ -157,6 +157,11 @@ una vez instalado usen las imagenes que están acontinuación
 
 https://mega.nz/#F!q0RwGbBR!CSzvGIPckXJKrnhW-xQZLg
 
+**Cisco ACS 5.8.1.4**
+solo cambien la ip de este y listo
+
+https://mega.nz/#F!OwgRybBY!Fc4TRBxDZNtjkFGYKNzIEA
+
 
 **357 Packet Tracer Labs**
 
