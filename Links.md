@@ -161,6 +161,8 @@ https://mega.nz/#F!q0RwGbBR!CSzvGIPckXJKrnhW-xQZLg
 
 solo cambien la ip de este y listo
 
+ACSAdmin:default
+
 https://mega.nz/#F!OwgRybBY!Fc4TRBxDZNtjkFGYKNzIEA
 
 
