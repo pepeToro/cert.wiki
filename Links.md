@@ -28,7 +28,7 @@ https://mega.nz/#F!mckVTShQ!NeqxJ3Gvr9FuOoZHd1-AgQ
 
 **Links CCNA 200-125**
 
-*****Ebook*****
+*****Ebook OCG*****
 
 https://mega.nz/#F!TkpyCALS!L2FyVtMdOnBuNtczA0_lEQ
 
@@ -41,15 +41,6 @@ http://www102.zippyshare.com/v/NQcNXCeD/file.html
 https://mega.nz/#F!dtkVTSgZ!ii701c8bmbcC0wkSmFu3WQ    RESUBIDO
 
 https://mega.nz/#F!GVQAHZoJ!sNQxvs4jwfN2QiGYcvzzFg **(ENI2)**
-
-**CiscoPress CCENT ICND1 100-105**
-
-https://mega.nz/#F!iZQ33CYC!zXyJS4CZoKUl2H6fa3wacw
-
-**CiscoPress CCNA ICND2 200-105**
-
-https://mega.nz/#F!qBw0yTrK!fwmDk_3NmVM5-DDi3Xqswg
-
 
 **Udemy CCNA 2016 200-125 Video Boot Camp with Chris Bryant**
 
