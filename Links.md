@@ -44,7 +44,7 @@ https://mega.nz/#F!GVQAHZoJ!sNQxvs4jwfN2QiGYcvzzFg **(ENI2)**
 
 **Udemy CCNA 2016 200-125 Video Boot Camp with Chris Bryant**
 
-https://mega.nz/#F!G1B2iJRS!wVFK9QhwU0Nfpsx0sccYPw
+https://mega.nz/#F!Us0lTBTR!xJMLzX-STY2ExxgB4LaR3Q
 
 
 **Udemy - Cisco CCNA Route and Switch (200-125) The Complete Course with Lazaro Diaz**
