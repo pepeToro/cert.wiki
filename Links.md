@@ -107,7 +107,11 @@ Images: https://mega.nz/#F!7hpSDRbJ!z-9hfFFVxOjFgQuoNmmDlg
 
 /opt/gns3/images/IOS/c7200-adventerprisek9-mz.152-4.S7.image
 
+**Nota: user:pass de linux mint:  mint:tnim **
 
+**SecureCRT**
+
+https://mega.nz/#!phs0wLpT!47aMSfK3ivjJQT1-5ZvraQ42FriG23d3rdgKRqvSxk8
 
 **Emulador UNETLAB**
 
