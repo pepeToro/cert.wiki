@@ -156,6 +156,11 @@ https://mega.nz/#F!q0RwGbBR!CSzvGIPckXJKrnhW-xQZLg
 
 solo cambien la ip de este y listo
 
+para entrar a configurar via consola:
+admin:Devilmaycry2
+
+y para entrar desde el navegador:
+show interface
 ACSAdmin:default
 
 https://mega.nz/#F!OwgRybBY!Fc4TRBxDZNtjkFGYKNzIEA
