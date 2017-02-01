@@ -179,6 +179,14 @@ https://mega.nz/#F!XtZyxY7J!e_0cVVO32ZP7x8F1U5FBcA
 
 https://mega.nz/#F!LogmFThA!g_YUbDS4cARg3RjA6Xo9Rw
 
+**31 Days Before Your
+CCNA Security 
+Exam
+A Day-By-Day Review Guide for the 
+IINS 210-260 Certification Exam**
+
+http://www48.zippyshare.com/v/cdVk7yDL/file.html
+
 **CEH v9**
 
 http://www5.zippyshare.com/v/DHevrNCm/file.html
