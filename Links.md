@@ -246,25 +246,45 @@ http://www5.zippyshare.com/v/HLE5z0q5/file.html
 **Pyhton for Network Engineers**
 
 http://www90.zippyshare.com/v/PzfAsThi/file.html
+
 http://www90.zippyshare.com/v/RCVnsTNN/file.html
+
 http://www90.zippyshare.com/v/8l7w1oYy/file.html
+
 http://www90.zippyshare.com/v/aB0rXqVT/file.html
+
 http://www90.zippyshare.com/v/fS5yXIUf/file.html
+
 http://www90.zippyshare.com/v/7slaTrFp/file.html
+
 http://www90.zippyshare.com/v/SChb6cie/file.html
+
 http://www90.zippyshare.com/v/AcurTUU3/file.html
+
 http://www90.zippyshare.com/v/W0jx2zsN/file.html
+
 http://www90.zippyshare.com/v/H2v6kY9v/file.html
+
 http://www90.zippyshare.com/v/8RX86MMv/file.html
+
 http://www90.zippyshare.com/v/eXuRBPJ6/file.html
+
 http://www90.zippyshare.com/v/7kTuPlv6/file.html
+
 http://www90.zippyshare.com/v/ourzrPHI/file.html
+
 http://www90.zippyshare.com/v/5lLYMhV3/file.html
+
 http://www90.zippyshare.com/v/Jr8ncmAr/file.html
+
 http://www90.zippyshare.com/v/Tkh9lC6a/file.html
+
 http://www90.zippyshare.com/v/gy1MOGcN/file.html
+
 http://www90.zippyshare.com/v/TbcRDumW/file.html
+
 http://www90.zippyshare.com/v/SpVk9uvT/file.html
+
 http://www90.zippyshare.com/v/TDWasVND/file.html
 
 
