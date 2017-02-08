@@ -52,9 +52,13 @@ https://mega.nz/#F!Us0lTBTR!xJMLzX-STY2ExxgB4LaR3Q
 Torrent: magnet:?xt=urn:btih:B41F988829B32F00279518593F4D1E6E0A08C218&dn=Udemy+-+CCNAx+200-125+Routing+and+Switching&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce 
 
 
-**cbtnuggets**
+**cbtnuggets ICND1 100-105**
 
 https://mega.nz/#F!wtd0kIyQ!NzE044yM123thnmOYd9ooA
+
+**cbtnuggets ICND2 200-105**
+
+magnet:?xt=urn:btih:A95EB62E8A4375139D1E9C3F1A9C8900D17C755B&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BCBT%20Nuggets%20%2F%20Jeremy%20Cioara%5D%20Cisco%20CCNA%20ICND2%20200-105%20%5B2017%2C%20ENG%5D
 
 **ITPro.TV Cisco CCENT 100-105**
 
