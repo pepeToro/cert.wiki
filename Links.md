@@ -49,6 +49,10 @@ https://mega.nz/#F!Us0lTBTR!xJMLzX-STY2ExxgB4LaR3Q
 
 **Udemy - Cisco CCNA Route and Switch (200-125) The Complete Course with Lazaro Diaz**
 
+https://mega.nz/#!IgNByRSK!2YGPAq0UlQZAv3ylQ9qWoXWSE9uKtNAcRBULjA8YivU
+
+**CCNA 200-125 sikander**
+
 Torrent: magnet:?xt=urn:btih:B41F988829B32F00279518593F4D1E6E0A08C218&dn=Udemy+-+CCNAx+200-125+Routing+and+Switching&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce 
 
 
