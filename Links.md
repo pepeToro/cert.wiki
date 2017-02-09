@@ -536,6 +536,17 @@ http://www69.zippyshare.com/v/kNRTUc80/file.html
 
 http://www69.zippyshare.com/v/9ZX1wXAx/file.html
 
+**CCNP Routing & Switching OCG**
+
+CCNP ROUTE Version 7.pdf
+http://www72.zippyshare.com/v/mMsFgs7E/file.html
+
+CCNP SWITCH Version 7.pdf
+http://www72.zippyshare.com/v/CesLDVIj/file.html
+
+CCNP TSHOOT Version 7.pdf
+http://www72.zippyshare.com/v/x7woN2q2/file.html
+
 **Todo el material que subí es gratis pero si gustas hacer alguna donación será bien recibida ya que toma mucho tiempo subir todo.**
 
 **https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=F2XHNNLAGWDG8**
