@@ -688,6 +688,11 @@ http://www69.zippyshare.com/v/kNRTUc80/file.html
 
 http://www69.zippyshare.com/v/9ZX1wXAx/file.html
 
+**LiveLesson CCNP v2 Complete**
+
+http://www49.zippyshare.com/v/Jr8gP5lh/file.html
+
+
 **CCNP Routing & Switching OCG**
 
 CCNP ROUTE Version 7.pdf
