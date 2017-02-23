@@ -1,4 +1,4 @@
-**ULTIMA MODIFICACIÓN: 16-02-2017**
+**ULTIMA MODIFICACIÓN:23-02-2017**
 
 Hola,
 
@@ -167,11 +167,82 @@ http://www27.zippyshare.com/v/9cCmWX30/file.html
 
 **ITPro.TV Cisco CCNA 200-105**
 
-https://mega.nz/#F!uhhSTTxZ!alrAk8WFk9jDkpnswEtYlw
+http://www13.zippyshare.com/v/x1j0KcaR/file.html
 
-**Pluralsight Cisco CCENT 100-105**
+http://www13.zippyshare.com/v/zzESkR5U/file.html
 
-https://mega.nz/#F!7x4yzQYJ!-JiOLI6GSAiV1evxhO4XrQ
+http://www13.zippyshare.com/v/9h4YLXDD/file.html
+
+http://www13.zippyshare.com/v/mGi4z66h/file.html
+
+http://www13.zippyshare.com/v/ruYlPV0R/file.html
+
+http://www13.zippyshare.com/v/jEGsXtQU/file.html
+
+http://www13.zippyshare.com/v/D8cT8UyT/file.html
+
+http://www13.zippyshare.com/v/haMvS9Mm/file.html
+
+http://www13.zippyshare.com/v/A3DHVDVP/file.html
+
+http://www13.zippyshare.com/v/LnFovrkv/file.html
+
+http://www13.zippyshare.com/v/5RX3wdDQ/file.html
+
+http://www13.zippyshare.com/v/5BKHUKGB/file.html
+
+http://www13.zippyshare.com/v/IKSNym4C/file.html
+
+http://www13.zippyshare.com/v/yj3upngp/file.html
+
+http://www13.zippyshare.com/v/zqwtyLU2/file.html
+
+http://www13.zippyshare.com/v/zYG1gQxe/file.html
+
+http://www13.zippyshare.com/v/fM6mRQMd/file.html
+
+http://www13.zippyshare.com/v/l0TvpQFo/file.html
+
+http://www13.zippyshare.com/v/Tf3H4xEw/file.html
+
+http://www13.zippyshare.com/v/IuD5nh4s/file.html
+
+http://www13.zippyshare.com/v/wsk3hJra/file.html
+
+http://www13.zippyshare.com/v/v4xB2d9P/file.html
+
+http://www13.zippyshare.com/v/g0pzLh7m/file.html
+
+http://www13.zippyshare.com/v/Ny1TNUMP/file.html
+
+http://www13.zippyshare.com/v/3OvnLzsz/file.html
+
+http://www13.zippyshare.com/v/6sEIXqI1/file.html
+
+http://www13.zippyshare.com/v/k3kiIB9s/file.html
+
+http://www13.zippyshare.com/v/Dq6T4lM5/file.html
+
+http://www13.zippyshare.com/v/SM0VyBBG/file.html
+
+http://www13.zippyshare.com/v/iGUrCdl9/file.html
+
+http://www13.zippyshare.com/v/fy323h5E/file.html
+
+http://www13.zippyshare.com/v/xvQdRO6r/file.html
+
+http://www13.zippyshare.com/v/EiRfO5wR/file.html
+
+http://www13.zippyshare.com/v/cvA4C0gW/file.html
+
+http://www13.zippyshare.com/v/ta2osaUU/file.html
+
+http://www13.zippyshare.com/v/wZCC4dYd/file.html
+
+http://www13.zippyshare.com/v/FMASbCFw/file.html
+
+http://www13.zippyshare.com/v/kog80AI1/file.html
+
 
 **Person_IT_Certification_-_CCNA_Routing_and_Switching_200-125**
 
