@@ -872,6 +872,70 @@ http://www72.zippyshare.com/v/CesLDVIj/file.html
 CCNP TSHOOT Version 7.pdf
 http://www72.zippyshare.com/v/x7woN2q2/file.html
 
+**Todo para el RHCSA y Linux+**
+
+**Red Hat Certified System Administrator (RHCSA) Second Edition**
+http://www96.zippyshare.com/v/yWiCgKUr/file.html
+
+http://www96.zippyshare.com/v/uwLcPEdq/file.html
+
+http://www96.zippyshare.com/v/CIMT1Bzx/file.html
+
+http://www96.zippyshare.com/v/XRQLpkUz/file.html
+
+http://www96.zippyshare.com/v/x1LBPz7y/file.html
+
+http://www96.zippyshare.com/v/1Bj4gGb6/file.html
+
+http://www96.zippyshare.com/v/55epYdeN/file.html
+
+http://www96.zippyshare.com/v/3SXH246z/file.html
+
+http://www96.zippyshare.com/v/hKbLeyZ9/file.html
+
+http://www96.zippyshare.com/v/J6PBPF3K/file.html
+
+http://www96.zippyshare.com/v/2DfhR4mQ/file.html
+
+http://www96.zippyshare.com/v/e5gzBnAE/file.html
+
+http://www96.zippyshare.com/v/fi3LxQ5U/file.html
+
+http://www96.zippyshare.com/v/ojhgAUVN/file.html
+
+http://www96.zippyshare.com/v/ogTixBam/file.html
+
+**Udemy - CentOS and Red Hat Linux to Certified System Administrator**
+
+http://www9.zippyshare.com/v/di39FiPR/file.html
+
+http://www9.zippyshare.com/v/1moXDEHX/file.html
+
+http://www9.zippyshare.com/v/CrTI55n3/file.html
+
+http://www9.zippyshare.com/v/srztnLIy/file.html
+
+http://www9.zippyshare.com/v/4M4pNAgY/file.html
+
+http://www9.zippyshare.com/v/PaYGCMNp/file.html
+
+http://www9.zippyshare.com/v/FC6IPnrX/file.html
+
+http://www9.zippyshare.com/v/ni8vhGHL/file.html
+
+http://www9.zippyshare.com/v/gDnk6raX/file.html
+
+http://www9.zippyshare.com/v/tbVqXrCf/file.html
+
+http://www9.zippyshare.com/v/1QhxbsGC/file.html
+
+http://www9.zippyshare.com/v/7s0fgz00/file.html
+
+http://www9.zippyshare.com/v/c5rwdpkF/file.html
+
+http://www9.zippyshare.com/v/k7rE0uR3/file.html
+
+
 **Todo el material que subí es gratis pero si gustas hacer alguna donación será bien recibida ya que toma mucho tiempo subir todo.**
 
 **https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=F2XHNNLAGWDG8**
