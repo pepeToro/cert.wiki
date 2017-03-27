@@ -935,6 +935,13 @@ http://www9.zippyshare.com/v/c5rwdpkF/file.html
 
 http://www9.zippyshare.com/v/k7rE0uR3/file.html
 
+**Guía Oficial Red Hat**
+
+http://www36.zippyshare.com/v/iehapDbt/file.html
+
+**RHCSA/RHCE by Michael Jang**
+
+http://www36.zippyshare.com/v/l6qqHGpP/file.html
 
 **Todo el material que subí es gratis pero si gustas hacer alguna donación será bien recibida ya que toma mucho tiempo subir todo.**
 
