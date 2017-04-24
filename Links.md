@@ -509,158 +509,107 @@ https://mega.nz/#F!XtZyxY7J!e_0cVVO32ZP7x8F1U5FBcA
 
 **ITProTV Security 210-260**
 
-ITProTV Security.part01.rar
-http://www76.zippyshare.com/v/FDeqA01V/file.html
+http://www23.zippyshare.com/v/hbDqs3j9/file.html
 
-ITProTV Security.part02.rar
-http://www76.zippyshare.com/v/uovh0FjC/file.html
+http://www23.zippyshare.com/v/7c9FQ6zB/file.html
 
-ITProTV Security.part03.rar
-http://www76.zippyshare.com/v/IxSJg5WL/file.html
+http://www23.zippyshare.com/v/1xPl3WyJ/file.html
 
-ITProTV Security.part04.rar
-http://www76.zippyshare.com/v/ZTIHvE6r/file.html
+http://www23.zippyshare.com/v/s6O4jX3s/file.html
 
-ITProTV Security.part05.rar
-http://www76.zippyshare.com/v/pNAO6wHK/file.html
+http://www23.zippyshare.com/v/oCIGETsd/file.html
 
-ITProTV Security.part06.rar
-http://www76.zippyshare.com/v/sy46OG6K/file.html
+http://www23.zippyshare.com/v/GsQB7nAK/file.html
 
-ITProTV Security.part07.rar
-http://www76.zippyshare.com/v/4N97AY00/file.html
+http://www23.zippyshare.com/v/kEd0v1C6/file.html
 
-ITProTV Security.part08.rar
-http://www76.zippyshare.com/v/JCHJg6Y5/file.html
+http://www23.zippyshare.com/v/kNCFosDM/file.html
 
-ITProTV Security.part09.rar
-http://www76.zippyshare.com/v/5LlcRXgD/file.html
+http://www23.zippyshare.com/v/xTpWIrbH/file.html
 
-ITProTV Security.part10.rar
-http://www76.zippyshare.com/v/AuYfJfXO/file.html
+http://www23.zippyshare.com/v/pgUbI55C/file.html
 
-ITProTV Security.part11.rar
-http://www76.zippyshare.com/v/xPm4bMJv/file.html
+http://www23.zippyshare.com/v/etFzv8he/file.html
 
-ITProTV Security.part12.rar
-http://www76.zippyshare.com/v/k67AtmDG/file.html
+http://www23.zippyshare.com/v/6KYrfCG0/file.html
 
-ITProTV Security.part13.rar
-http://www76.zippyshare.com/v/a14TJlS0/file.html
+http://www23.zippyshare.com/v/bgwUuk9M/file.html
 
-ITProTV Security.part14.rar
-http://www76.zippyshare.com/v/ggJm0f1S/file.html
+http://www23.zippyshare.com/v/9hXYbbob/file.html
 
-ITProTV Security.part15.rar
-http://www76.zippyshare.com/v/cbjuvi2h/file.html
+http://www23.zippyshare.com/v/6mdlVGNH/file.html
 
-ITProTV Security.part16.rar
-http://www76.zippyshare.com/v/OMGizhrr/file.html
+http://www23.zippyshare.com/v/vJE6F9Dz/file.html
 
-ITProTV Security.part17.rar
-http://www76.zippyshare.com/v/OLfxgLfZ/file.html
+http://www23.zippyshare.com/v/HT7VZND8/file.html
 
-ITProTV Security.part18.rar
-http://www76.zippyshare.com/v/GZNWGSwX/file.html
+http://www23.zippyshare.com/v/pjFJxn8U/file.html
 
-ITProTV Security.part19.rar
-http://www76.zippyshare.com/v/jSswTlol/file.html
+http://www23.zippyshare.com/v/tRtbASep/file.html
 
-ITProTV Security.part20.rar
-http://www76.zippyshare.com/v/0gm3DtTp/file.html
+http://www23.zippyshare.com/v/gj2O1GeA/file.html
 
-ITProTV Security.part21.rar
-http://www76.zippyshare.com/v/yJBxfoaT/file.html
+http://www23.zippyshare.com/v/H9wRpkna/file.html
 
-ITProTV Security.part22.rar
-http://www76.zippyshare.com/v/M2b3x5MS/file.html
+http://www23.zippyshare.com/v/23CEgshp/file.html
 
-ITProTV Security.part23.rar
-http://www76.zippyshare.com/v/ztJiup9G/file.html
+http://www23.zippyshare.com/v/5uhtHtqc/file.html
 
-ITProTV Security.part24.rar
-http://www76.zippyshare.com/v/pDglwMON/file.html
+http://www23.zippyshare.com/v/LMMFdHMw/file.html
 
-ITProTV Security.part25.rar
-http://www76.zippyshare.com/v/FeLGVaAk/file.html
+http://www23.zippyshare.com/v/G9FxxcHO/file.html
 
-ITProTV Security.part26.rar
-http://www76.zippyshare.com/v/2eMEcoov/file.html
+http://www23.zippyshare.com/v/z5p2WDR7/file.html
 
-ITProTV Security.part27.rar
-http://www76.zippyshare.com/v/1jiopYWp/file.html
+http://www23.zippyshare.com/v/XQKikRVx/file.html
 
-ITProTV Security.part28.rar
-http://www76.zippyshare.com/v/l3MT0PNI/file.html
+http://www23.zippyshare.com/v/gEWekXBg/file.html
 
-ITProTV Security.part29.rar
-http://www76.zippyshare.com/v/QimJXcTr/file.html
+http://www23.zippyshare.com/v/NFBvlyiG/file.html
 
-ITProTV Security.part30.rar
-http://www76.zippyshare.com/v/FZVzcnsl/file.html
+http://www23.zippyshare.com/v/VKtMGJyy/file.html
 
-ITProTV Security.part31.rar
-http://www76.zippyshare.com/v/jOXPQlB3/file.html
+http://www23.zippyshare.com/v/o6JsDKln/file.html
 
-ITProTV Security.part32.rar
-http://www76.zippyshare.com/v/Zu37eb5o/file.html
+http://www23.zippyshare.com/v/jr7PIZjK/file.html
 
-ITProTV Security.part33.rar
-http://www76.zippyshare.com/v/2KyoVElX/file.html
+http://www23.zippyshare.com/v/hcjs4rqi/file.html
 
-ITProTV Security.part34.rar
-http://www76.zippyshare.com/v/gqx4FCbc/file.html
+http://www23.zippyshare.com/v/zvsNllVm/file.html
 
-ITProTV Security.part35.rar
-http://www76.zippyshare.com/v/9E5Ct71h/file.html
+http://www23.zippyshare.com/v/mEYaghtS/file.html
 
-ITProTV Security.part36.rar
-http://www76.zippyshare.com/v/XBskMgW5/file.html
+http://www23.zippyshare.com/v/tmCv2vYV/file.html
 
-ITProTV Security.part37.rar
-http://www76.zippyshare.com/v/2h5Nlu9X/file.html
+http://www23.zippyshare.com/v/MV15kz12/file.html
 
-ITProTV Security.part38.rar
-http://www76.zippyshare.com/v/unCE8vxq/file.html
+http://www23.zippyshare.com/v/fGYEY1DO/file.html
 
-ITProTV Security.part39.rar
-http://www76.zippyshare.com/v/PSpq1Sfw/file.html
+http://www23.zippyshare.com/v/ChnoZ5qm/file.html
 
-ITProTV Security.part40.rar
-http://www76.zippyshare.com/v/lpFOle2P/file.html
+http://www23.zippyshare.com/v/wIawDWLI/file.html
 
-ITProTV Security.part41.rar
-http://www76.zippyshare.com/v/sBfZTlpf/file.html
+http://www23.zippyshare.com/v/1F8UtaI3/file.html
 
-ITProTV Security.part42.rar
-http://www76.zippyshare.com/v/rBziesP7/file.html
+http://www23.zippyshare.com/v/FKhjsXCG/file.html
 
-ITProTV Security.part43.rar
-http://www76.zippyshare.com/v/Fw5IFxsD/file.html
+http://www23.zippyshare.com/v/gBAOI0IE/file.html
 
-ITProTV Security.part44.rar
-http://www76.zippyshare.com/v/mQqlnKHk/file.html
+http://www23.zippyshare.com/v/HFmDYaRL/file.html
 
-ITProTV Security.part45.rar
-http://www76.zippyshare.com/v/Pg5hydPk/file.html
+http://www23.zippyshare.com/v/amizoDx7/file.html
 
-ITProTV Security.part46.rar
-http://www76.zippyshare.com/v/mf70Jf7w/file.html
+http://www23.zippyshare.com/v/N9RdZi3t/file.html
 
-ITProTV Security.part47.rar
-http://www76.zippyshare.com/v/eYVw4mt4/file.html
+http://www23.zippyshare.com/v/UzSXLg4l/file.html
 
-ITProTV Security.part48.rar
-http://www76.zippyshare.com/v/N9eABHPE/file.html
+http://www23.zippyshare.com/v/0KGFAWOQ/file.html
 
-ITProTV Security.part49.rar
-http://www76.zippyshare.com/v/2XDDSZ0J/file.html
+http://www23.zippyshare.com/v/8alRMFYP/file.html
 
-ITProTV Security.part50.rar
-http://www76.zippyshare.com/v/0idJnhIl/file.html
+http://www23.zippyshare.com/v/hcfD9JI6/file.html
 
-ITProTV Security.part51.rar
-http://www76.zippyshare.com/v/DfVmy4Fp/file.html
+http://www23.zippyshare.com/v/E0ZLo6tP/file.html
 
 
 **31 Days Before Your
