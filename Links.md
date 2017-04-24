@@ -481,13 +481,19 @@ https://mega.nz/#F!q0RwGbBR!CSzvGIPckXJKrnhW-xQZLg
 **Cisco ACS 5.8.1.4**
 
 solo cambien la ip de este y listo
+-conf t
+-int g0
+no ip address 148...... 255.255.255.0
+ip address x.x.x.x 255.255.255.0
+-conf t
+ip default-gateway x.x.x.x 255.255.255.0
 
 para entrar a configurar via consola:
 admin:Devilmaycry2
 
 y para entrar desde el navegador:
 show interface
-ACSAdmin:default
+ACSAdmin:Devilmaycry2
 
 https://mega.nz/#F!OwgRybBY!Fc4TRBxDZNtjkFGYKNzIEA
 
