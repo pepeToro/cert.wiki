@@ -64,6 +64,10 @@ magnet:?xt=urn:btih:19251dbf85644e54118ddcb70d0b384ab1a1e497&dn=CBT+Nuggets+-+CC
 
 magnet:?xt=urn:btih:A95EB62E8A4375139D1E9C3F1A9C8900D17C755B&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%5BCBT%20Nuggets%20%2F%20Jeremy%20Cioara%5D%20Cisco%20CCNA%20ICND2%20200-105%20%5B2017%2C%20ENG%5D
 
+***CBT Nuggets 100-105 Labs***
+
+http://www18.zippyshare.com/v/zGPrjn4S/file.html
+
 **ITPro.TV Cisco CCENT 100-105**
 
 http://www96.zippyshare.com/v/F5ASevXM/file.html
