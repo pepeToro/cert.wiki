@@ -1,4 +1,4 @@
-**ULTIMA MODIFICACIÓN:27-03-2017**
+**ULTIMA MODIFICACIÓN:02-05-2017**
 
 Hola,
 
@@ -58,7 +58,7 @@ Torrent: magnet:?xt=urn:btih:B41F988829B32F00279518593F4D1E6E0A08C218&dn=Udemy+-
 
 **cbtnuggets ICND1 100-105**
 
-https://mega.nz/#F!wtd0kIyQ!NzE044yM123thnmOYd9ooA
+magnet:?xt=urn:btih:19251dbf85644e54118ddcb70d0b384ab1a1e497&dn=CBT+Nuggets+-+CCNA+ICND1+100-105&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Fexodus.desync.com%3A6969
 
 **cbtnuggets ICND2 200-105**
 
