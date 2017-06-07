@@ -1,4 +1,4 @@
-**ULTIMA MODIFICACIÓN:02-05-2017**
+**ULTIMA MODIFICACIÓN:07-06-2017**
 
 Hola,
 
@@ -67,6 +67,18 @@ magnet:?xt=urn:btih:A95EB62E8A4375139D1E9C3F1A9C8900D17C755B&tr=http%3A%2F%2Fbt2
 ***CBT Nuggets 100-105 Labs***
 
 http://www18.zippyshare.com/v/zGPrjn4S/file.html
+
+**SUBNETTING VIDEOS**
+http://www109.zippyshare.com/v/MEayqsRl/file.html
+
+http://www109.zippyshare.com/v/QBBAV7qa/file.html
+
+http://www109.zippyshare.com/v/ZdGCDKak/file.html
+
+http://www109.zippyshare.com/v/nxW6Al3I/file.html
+
+http://www109.zippyshare.com/v/5XKyA5np/file.html
+
 
 **ITPro.TV Cisco CCENT 100-105**
 
