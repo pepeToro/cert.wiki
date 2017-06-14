@@ -1,4 +1,4 @@
-**ULTIMA MODIFICACIÓN:07-06-2017**
+**ULTIMA MODIFICACIÓN:14-06-2017**
 
 Hola,
 
@@ -738,95 +738,31 @@ https://mega.nz/#F!Y4UyRBpS!vpg7U-RY0-pTkCzEoVvDEQ
 
 **INE CCNP R&S v2**
 
-http://www69.zippyshare.com/v/UVrqyEXK/file.html
+https://openload.co/f/wsXsm3PNG6I/ccnp.part05.rar
 
-http://www69.zippyshare.com/v/ABCNSmj7/file.html
+https://openload.co/f/jVrRLSJUO_M/ccnp.part02.rar
 
-http://www69.zippyshare.com/v/lWytvEQN/file.html
+https://openload.co/f/9WdpJycx1us/ccnp.part06.rar
 
-http://www69.zippyshare.com/v/BxbMAkph/file.html
+https://openload.co/f/4NS_-g9iwz4/ccnp.part08.rar
 
-http://www69.zippyshare.com/v/gOIAg5Gp/file.html
+https://openload.co/f/bOAI6HYqEbE/ccnp.part01.rar
 
-http://www69.zippyshare.com/v/XeCyMBZM/file.html
+https://openload.co/f/PS-r9lAKT1M/ccnp.part04.rar
 
-http://www69.zippyshare.com/v/sTZZdXw0/file.html
+https://openload.co/f/-Jlxhaxe728/ccnp.part07.rar
 
-http://www69.zippyshare.com/v/OsNTMwWI/file.html
+https://openload.co/f/n0LvP99JW7s/ccnp.part13.rar
 
-http://www69.zippyshare.com/v/sCESJQht/file.html
+https://openload.co/f/5zO35REVgYQ/ccnp.part03.rar
 
-http://www69.zippyshare.com/v/y4a9XXc2/file.html
+https://openload.co/f/5mBRyj9sqwc/ccnp.part09.rar
 
-http://www69.zippyshare.com/v/F2xvxIq0/file.html
+https://openload.co/f/OJqoKOw2ePg/ccnp.part11.rar
 
-http://www69.zippyshare.com/v/r6cjxu73/file.html
+https://openload.co/f/6n86nHV6K8A/ccnp.part12.rar
 
-http://www69.zippyshare.com/v/h6mTF4NF/file.html
-
-http://www69.zippyshare.com/v/st2pQ10p/file.html
-
-http://www69.zippyshare.com/v/Hux5xOCR/file.html
-
-http://www69.zippyshare.com/v/UtdK7Kcs/file.html
-
-http://www69.zippyshare.com/v/Vlh2TmNd/file.html
-
-http://www69.zippyshare.com/v/J3jt5fTx/file.html
-
-http://www69.zippyshare.com/v/gdYkmpBG/file.html
-
-http://www69.zippyshare.com/v/aXEaf7Zs/file.html
-
-http://www69.zippyshare.com/v/EwP8wzKA/file.html
-
-http://www69.zippyshare.com/v/MKyqPYNp/file.html
-
-http://www69.zippyshare.com/v/TSuNuvsv/file.html
-
-http://www69.zippyshare.com/v/vG6CNPPq/file.html
-
-http://www69.zippyshare.com/v/75kbMtcc/file.html
-
-http://www69.zippyshare.com/v/jnlZrdgY/file.html
-
-http://www69.zippyshare.com/v/sK51PrcN/file.html
-
-http://www69.zippyshare.com/v/JCt7cRjA/file.html
-
-http://www69.zippyshare.com/v/6oq4Nmkg/file.html
-
-http://www69.zippyshare.com/v/Iw04RpNJ/file.html
-
-http://www69.zippyshare.com/v/qIi8gVoG/file.html
-
-http://www69.zippyshare.com/v/AWMj3AC5/file.html
-
-http://www69.zippyshare.com/v/B66Ih1PS/file.html
-
-http://www69.zippyshare.com/v/L9X8sfDy/file.html
-
-http://www69.zippyshare.com/v/CFRF5xf1/file.html
-
-http://www69.zippyshare.com/v/g2hBt7bh/file.html
-
-http://www69.zippyshare.com/v/1NRrxPDC/file.html
-
-http://www69.zippyshare.com/v/UsWBqwnc/file.html
-
-http://www69.zippyshare.com/v/dGwHS3ns/file.html
-
-http://www69.zippyshare.com/v/akPoetng/file.html
-
-http://www69.zippyshare.com/v/7yo60txV/file.html
-
-http://www69.zippyshare.com/v/Dpt8Me1c/file.html
-
-http://www69.zippyshare.com/v/OI4BORwP/file.html
-
-http://www69.zippyshare.com/v/kNRTUc80/file.html
-
-http://www69.zippyshare.com/v/9ZX1wXAx/file.html
+https://openload.co/f/1ivwTEOqwHU/ccnp.part10.rar
 
 **LiveLesson CCNP v2 Complete**
 
