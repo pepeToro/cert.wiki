@@ -1,4 +1,4 @@
-**ULTIMA MODIFICACIÓN:14-06-2017**
+**ULTIMA MODIFICACIÓN:19-06-2017**
 
 Hola,
 
@@ -639,49 +639,24 @@ http://www48.zippyshare.com/v/cdVk7yDL/file.html
 
 **CEH v9**
 
-http://www5.zippyshare.com/v/DHevrNCm/file.html
+https://openload.co/f/JcKR07VwP5I/CEH.part01.rar
 
-http://www5.zippyshare.com/v/PUiJYnR5/file.html
+https://openload.co/f/ATpWFM8X5y4/CEH.part06.rar
 
-http://www5.zippyshare.com/v/auFHlRk9/file.html
+https://openload.co/f/2kKAveAh9b0/CEH.part02.rar
 
-http://www5.zippyshare.com/v/nWYnEkbf/file.html
+https://openload.co/f/4ZkeMAHYVRA/CEH.part03.rar
 
-http://www5.zippyshare.com/v/RBNHO7zQ/file.html
+https://openload.co/f/L7oOUHQC3gs/CEH.part08.rar
 
-http://www5.zippyshare.com/v/tfCsboBl/file.html
+https://openload.co/f/QJ2GxgXHICU/CEH.part04.rar
 
-http://www5.zippyshare.com/v/TL3oPUHf/file.html
+https://openload.co/f/oRINLD4K2GA/CEH.part05.rar
 
-http://www5.zippyshare.com/v/VrJUKQWY/file.html
+https://openload.co/f/mXYmrhTEK14/CEH.part09.rar
 
-http://www5.zippyshare.com/v/9pwUn7ZV/file.html
+https://openload.co/f/P0auYn014U8/CEH.part07.rar
 
-http://www5.zippyshare.com/v/8Zw7w1fB/file.html
-
-http://www5.zippyshare.com/v/5kZXbLye/file.html
-
-http://www5.zippyshare.com/v/BiUTbvWo/file.html
-
-http://www5.zippyshare.com/v/DtXUp8RV/file.html
-
-http://www5.zippyshare.com/v/cgvv2uH7/file.html
-
-http://www5.zippyshare.com/v/fN5hhcLg/file.html
-
-http://www5.zippyshare.com/v/VxkWYagJ/file.html
-
-http://www5.zippyshare.com/v/2f0ckSHS/file.html
-
-http://www5.zippyshare.com/v/XywVc7CG/file.html
-
-http://www5.zippyshare.com/v/Q0FIILem/file.html
-
-http://www5.zippyshare.com/v/bz7vCLiU/file.html
-
-http://www5.zippyshare.com/v/KkRPgjNK/file.html
-
-http://www5.zippyshare.com/v/HLE5z0q5/file.html
 
 **EXTRAS**
 
