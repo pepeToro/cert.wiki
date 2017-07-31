@@ -1,4 +1,4 @@
-**ULTIMA MODIFICACIÓN:19-06-2017**
+**ULTIMA MODIFICACIÓN:31-07-2017**
 
 Hola,
 
@@ -639,23 +639,7 @@ http://www48.zippyshare.com/v/cdVk7yDL/file.html
 
 **CEH v9**
 
-https://openload.co/f/JcKR07VwP5I/CEH.part01.rar
-
-https://openload.co/f/ATpWFM8X5y4/CEH.part06.rar
-
-https://openload.co/f/2kKAveAh9b0/CEH.part02.rar
-
-https://openload.co/f/4ZkeMAHYVRA/CEH.part03.rar
-
-https://openload.co/f/L7oOUHQC3gs/CEH.part08.rar
-
-https://openload.co/f/QJ2GxgXHICU/CEH.part04.rar
-
-https://openload.co/f/oRINLD4K2GA/CEH.part05.rar
-
-https://openload.co/f/mXYmrhTEK14/CEH.part09.rar
-
-https://openload.co/f/P0auYn014U8/CEH.part07.rar
+https://www.mediafire.com/folder/9lxtz2wbw3g79/CEH_9
 
 
 **EXTRAS**
