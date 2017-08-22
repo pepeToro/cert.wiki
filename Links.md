@@ -1,4 +1,4 @@
-**ULTIMA MODIFICACIÓN:31-07-2017**
+**ULTIMA MODIFICACIÓN:21-08-2017**
 
 Hola,
 
@@ -476,6 +476,12 @@ abren su navegador y pegan la ip que configuraron y el user:pass es:
 
 admin:unl
 
+**EVE-NG**
+
+Emulador UNETLAB actualizado y mejorado
+
+http://www.eve-ng.com/
+
 **VMWARE**
 
 http://www.intercambiosvirtuales.org/software/vmware-workstation-12-pro-multiples-sistemas-operativos-ejecutandose-en-tu-ordenador
@@ -690,6 +696,9 @@ http://www90.zippyshare.com/v/TDWasVND/file.html
 
 
 **CCNP V2**
+
+**Pluralsight CCNP **
+Pluralsight CCNP.part03.rar http://www58.zippyshare.com/v/paJqWVXV/file.html Pluralsight CCNP.part04.rar http://www58.zippyshare.com/v/YxhRpfhr/file.html Pluralsight CCNP.part05.rar http://www58.zippyshare.com/v/vy2dSdY7/file.html Pluralsight CCNP.part06.rar http://www58.zippyshare.com/v/4WxQ4GkZ/file.html Pluralsight CCNP.part07.rar http://www58.zippyshare.com/v/xzcvrJ86/file.html Pluralsight CCNP.part08.rar http://www58.zippyshare.com/v/OTMqmHyD/file.html Pluralsight CCNP.part01.rar http://www34.zippyshare.com/v/bpemkXo0/file.html Pluralsight CCNP.part02.rar http://www34.zippyshare.com/v/Dg8uFp04/file.html Pluralsight CCNP.part09.rar http://www34.zippyshare.com/v/Ot7iizj5/file.html Pluralsight CCNP.part10.rar http://www34.zippyshare.com/v/HyZBAoHM/file.html Pluralsight CCNP.part11.rar http://www34.zippyshare.com/v/7g63vcKJ/file.html Pluralsight CCNP.part12.rar http://www34.zippyshare.com/v/MkR5o8iT/file.html
 
 **ITProTV Completo (route, switch, TS)**
 
