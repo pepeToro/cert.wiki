@@ -1,4 +1,4 @@
-**ULTIMA MODIFICACIÓN:21-08-2017**
+**ULTIMA MODIFICACIÓN:15-09-2017**
 
 Hola,
 
@@ -493,6 +493,11 @@ Si están empezando tal vez les conviene mas GNS3 ya que es mas sencillo de usar
 https://www.gns3.com/
 
 una vez instalado usen las imagenes que están acontinuación
+
+**GNS3 EQUIPADO**
+
+GNS3VMEQUIPADA.zip
+http://www108.zippyshare.com/v/zPlwDIso/file.html
 
 
 **Cisco iOSv and Images for UNL and GNS3 (Avanzado)**
