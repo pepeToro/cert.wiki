@@ -1,5 +1,3 @@
-**ULTIMA MODIFICACIÓN:15-09-2017**
-
 Hola,
 
 ya que son muchos links he decidido crear este pequeño git, donde iré actualizando los links y de esta forma solo les envio un unico link
@@ -30,7 +28,10 @@ https://mega.nz/#F!mckVTShQ!NeqxJ3Gvr9FuOoZHd1-AgQ
 
 *****Ebook OCG*****
 
-https://mega.nz/#F!TkpyCALS!L2FyVtMdOnBuNtczA0_lEQ
+http://www2.zippyshare.com/v/gXwyLuew/file.html
+
+http://www2.zippyshare.com/v/NeYtpJMF/file.html
+
 
 **CiscoPress CCNA Routing and Switching Portable Command Guide (2016)**
 
