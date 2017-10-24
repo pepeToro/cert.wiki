@@ -429,30 +429,6 @@ GNS3: https://github.com/GNS3/gns3-gui/releases/download/v1.5.2/GNS3-1.5.2-all-i
 
 VM: https://github.com/GNS3/gns3-gui/releases/download/v1.5.2/GNS3.VM.VMware.Workstation.1.5.2.zip
 
-y estás son las imagenes para que lo tengan super equipado:
-
-Images: https://mega.nz/#F!7hpSDRbJ!z-9hfFFVxOjFgQuoNmmDlg
-
-/opt/gns3/images/QEMU/vios-adventerprisek9-m.vmdk.SPA.156-2.T
-
-/opt/gns3/images/QEMU/linux-microcore-4.0.2-clean.img
-
-/opt/gns3/images/QEMU/linuxmint-17-3-rosa-xfce-64bit.qcow2
-
-/opt/gns3/images/QEMU/vios_l2-adventerprisek9-m.vmdk.SSA.152-4.0.55.E
-
-/opt/gns3/images/QEMU/asav952-204.qcow2
-
-/opt/gns3/images/IOU/L2-ADVENTERPRISEK9-M-15.2-IRON-20151103.bin
-
-/opt/gns3/images/IOU/CiscoKeyGen.py
-
-/opt/gns3/images/IOS/c3725-adventerprisek9-mz.124-15.T14.image
-
-/opt/gns3/images/IOS/c7200-adventerprisek9-mz.152-4.S7.image
-
-**Nota: user:pass de linux mint:  mint:tnim **
-
 **SecureCRT**
 
 https://mega.nz/#!phs0wLpT!47aMSfK3ivjJQT1-5ZvraQ42FriG23d3rdgKRqvSxk8
