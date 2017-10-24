@@ -457,26 +457,6 @@ Images: https://mega.nz/#F!7hpSDRbJ!z-9hfFFVxOjFgQuoNmmDlg
 
 https://mega.nz/#!phs0wLpT!47aMSfK3ivjJQT1-5ZvraQ42FriG23d3rdgKRqvSxk8
 
-**Emulador UNETLAB**
-
-http://www.unetlab.com/download/index.html
-
-Una vez que lo descarguen y lo ejecuten con vmware deben actualizarlo:
-
-**user:password**
-
-root:unl
-
-apt-get update
-
-apt-get install unetlab
-
-y tendrán la ultima versión
-
-abren su navegador y pegan la ip que configuraron y el user:pass es:
-
-admin:unl
-
 **EVE-NG**
 
 Emulador UNETLAB actualizado y mejorado
