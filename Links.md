@@ -749,14 +749,18 @@ http://www49.zippyshare.com/v/Jr8gP5lh/file.html
 
 **CCNP Routing & Switching OCG**
 
-CCNP ROUTE Version 7.pdf
-http://www72.zippyshare.com/v/mMsFgs7E/file.html
+CCNP Routing and Switching ROUTE 300-101 Official Cert Guide.pdf
 
-CCNP SWITCH Version 7.pdf
-http://www72.zippyshare.com/v/CesLDVIj/file.html
+http://www87.zippyshare.com/v/u4pl9sMl/file.html
 
-CCNP TSHOOT Version 7.pdf
-http://www72.zippyshare.com/v/x7woN2q2/file.html
+CCNP Routing and Switching SWITCH 300-115 Official Cert Guide.pdf
+
+http://www87.zippyshare.com/v/MLtrOT6H/file.html
+
+CCNP Routing and Switching TSHOOT 300-135 Official Cert Guide.pdf
+
+http://www87.zippyshare.com/v/SAKFFiKL/file.html
+
 
 **Todo para el RHCSA y Linux+**
 
