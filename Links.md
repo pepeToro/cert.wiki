@@ -50,7 +50,7 @@ https://mega.nz/#F!Us0lTBTR!xJMLzX-STY2ExxgB4LaR3Q
 
 **Udemy - Cisco CCNA Route and Switch (200-125) The Complete Course with Lazaro Diaz**
 
-https://mega.nz/#!IgNByRSK!2YGPAq0UlQZAv3ylQ9qWoXWSE9uKtNAcRBULjA8YivU
+https://www.freetutorials.us/wp-content/uploads/2017/08/FreeTutorials.us-cisco-ccna-200-125-the-complete-course.torrent
 
 **CCNA 200-125 sikander**
 
