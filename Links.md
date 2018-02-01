@@ -494,7 +494,7 @@ https://mega.nz/#!vtUAkSRJ!Ux66RNRjITg5bxS0ZUFYJhebyZsRDjB4v4O-Z3nsAAs
 
 **Links CCNA Security 210-260**
 
-**INE BOOTCAMP**
+**INE SEC BOOTCAMP**
 
 https://www.4shared.com/get/sLcewIsece/INE_-_CCNA_Security_Bootcamp__.html
 
@@ -504,109 +504,26 @@ https://upw.io/sJ/ITpro.TV_-_Cisco_ASA_Express_Security.7z
 
 https://upw.io/sJ/ITpro.TV_-_Cisco_ASA_Express_Security.7z
 
+**CCNA Security 210-260 Official Cert Guide**
+
+https://userscloud.com/tw40cx5qy5r2
+
+**LiveLessons - Cisco Firepower and Advanced Malware Protection**
+
+https://upw.io/IT/LiveLessons_-_Cisco_Firepower_and_Advanced_Malware_Protection.7z
+
+**CCNA Security Real World Labs – Cisco ASA, Network Security**
+
+https://mega.nz/#F!UpNV2RKZ!BTx9aXoRUJaAsCqus3dp8w
+
+**LiveLessons-Cisco ASA 5500-X Series Next-Generation Firewalls**
+
+https://mega.nz/#F!t1MDxTTZ!KWkyikJFkMsFlx_0405jIw
+
 **ITProTV Security 210-260**
 
-http://www23.zippyshare.com/v/hbDqs3j9/file.html
+https://mega.nz/#F!b4E3HSiZ!qdekMQ_PUWBcDkSyoZtvaw
 
-http://www23.zippyshare.com/v/7c9FQ6zB/file.html
-
-http://www23.zippyshare.com/v/1xPl3WyJ/file.html
-
-http://www23.zippyshare.com/v/s6O4jX3s/file.html
-
-http://www23.zippyshare.com/v/oCIGETsd/file.html
-
-http://www23.zippyshare.com/v/GsQB7nAK/file.html
-
-http://www23.zippyshare.com/v/kEd0v1C6/file.html
-
-http://www23.zippyshare.com/v/kNCFosDM/file.html
-
-http://www23.zippyshare.com/v/xTpWIrbH/file.html
-
-http://www23.zippyshare.com/v/pgUbI55C/file.html
-
-http://www23.zippyshare.com/v/etFzv8he/file.html
-
-http://www23.zippyshare.com/v/6KYrfCG0/file.html
-
-http://www23.zippyshare.com/v/bgwUuk9M/file.html
-
-http://www23.zippyshare.com/v/9hXYbbob/file.html
-
-http://www23.zippyshare.com/v/6mdlVGNH/file.html
-
-http://www23.zippyshare.com/v/vJE6F9Dz/file.html
-
-http://www23.zippyshare.com/v/HT7VZND8/file.html
-
-http://www23.zippyshare.com/v/pjFJxn8U/file.html
-
-http://www23.zippyshare.com/v/tRtbASep/file.html
-
-http://www23.zippyshare.com/v/gj2O1GeA/file.html
-
-http://www23.zippyshare.com/v/H9wRpkna/file.html
-
-http://www23.zippyshare.com/v/23CEgshp/file.html
-
-http://www23.zippyshare.com/v/5uhtHtqc/file.html
-
-http://www23.zippyshare.com/v/LMMFdHMw/file.html
-
-http://www23.zippyshare.com/v/G9FxxcHO/file.html
-
-http://www23.zippyshare.com/v/z5p2WDR7/file.html
-
-http://www23.zippyshare.com/v/XQKikRVx/file.html
-
-http://www23.zippyshare.com/v/gEWekXBg/file.html
-
-http://www23.zippyshare.com/v/NFBvlyiG/file.html
-
-http://www23.zippyshare.com/v/VKtMGJyy/file.html
-
-http://www23.zippyshare.com/v/o6JsDKln/file.html
-
-http://www23.zippyshare.com/v/jr7PIZjK/file.html
-
-http://www23.zippyshare.com/v/hcjs4rqi/file.html
-
-http://www23.zippyshare.com/v/zvsNllVm/file.html
-
-http://www23.zippyshare.com/v/mEYaghtS/file.html
-
-http://www23.zippyshare.com/v/tmCv2vYV/file.html
-
-http://www23.zippyshare.com/v/MV15kz12/file.html
-
-http://www23.zippyshare.com/v/fGYEY1DO/file.html
-
-http://www23.zippyshare.com/v/ChnoZ5qm/file.html
-
-http://www23.zippyshare.com/v/wIawDWLI/file.html
-
-http://www23.zippyshare.com/v/1F8UtaI3/file.html
-
-http://www23.zippyshare.com/v/FKhjsXCG/file.html
-
-http://www23.zippyshare.com/v/gBAOI0IE/file.html
-
-http://www23.zippyshare.com/v/HFmDYaRL/file.html
-
-http://www23.zippyshare.com/v/amizoDx7/file.html
-
-http://www23.zippyshare.com/v/N9RdZi3t/file.html
-
-http://www23.zippyshare.com/v/UzSXLg4l/file.html
-
-http://www23.zippyshare.com/v/0KGFAWOQ/file.html
-
-http://www23.zippyshare.com/v/8alRMFYP/file.html
-
-http://www23.zippyshare.com/v/hcfD9JI6/file.html
-
-http://www23.zippyshare.com/v/E0ZLo6tP/file.html
 
 
 **31 Days Before Your
