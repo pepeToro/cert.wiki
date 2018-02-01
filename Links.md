@@ -494,46 +494,15 @@ https://mega.nz/#!vtUAkSRJ!Ux66RNRjITg5bxS0ZUFYJhebyZsRDjB4v4O-Z3nsAAs
 
 **Links CCNA Security 210-260**
 
-https://mega.nz/#F!XtZyxY7J!e_0cVVO32ZP7x8F1U5FBcA
+**INE BOOTCAMP**
+
+https://www.4shared.com/get/sLcewIsece/INE_-_CCNA_Security_Bootcamp__.html
+
+https://upw.io/sJ/ITpro.TV_-_Cisco_ASA_Express_Security.7z
 
 **ITProTV ASA Express Security**
 
-http://www6.zippyshare.com/v/JMxPHxpP/file.html
-
-http://www6.zippyshare.com/v/WstBqrvu/file.html
-
-http://www6.zippyshare.com/v/EagBatJr/file.html
-
-http://www6.zippyshare.com/v/UI8LdTYm/file.html
-
-http://www6.zippyshare.com/v/eME4zXwZ/file.html
-
-http://www6.zippyshare.com/v/amDjiVR8/file.html
-
-http://www6.zippyshare.com/v/kzqhAbT6/file.html
-
-http://www6.zippyshare.com/v/xXskD6D6/file.html
-
-http://www6.zippyshare.com/v/kG95bEfJ/file.html
-
-http://www6.zippyshare.com/v/p6kCJ1Ww/file.html
-
-http://www6.zippyshare.com/v/yF1h6PKM/file.html
-
-http://www6.zippyshare.com/v/1r1PxFcZ/file.html
-
-http://www6.zippyshare.com/v/8RDWKldK/file.html
-
-http://www6.zippyshare.com/v/2CAiI80g/file.html
-
-http://www6.zippyshare.com/v/xaZKsGCq/file.html
-
-http://www6.zippyshare.com/v/rlW0RxTd/file.html
-
-http://www6.zippyshare.com/v/IOfpWCZD/file.html
-
-http://www6.zippyshare.com/v/cTITJgR9/file.html
-
+https://upw.io/sJ/ITpro.TV_-_Cisco_ASA_Express_Security.7z
 
 **ITProTV Security 210-260**
 
