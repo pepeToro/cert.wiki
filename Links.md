@@ -570,6 +570,54 @@ CCNP Routing and Switching TSHOOT 300-135 Official Cert Guide.pdf
 
 http://www87.zippyshare.com/v/SAKFFiKL/file.html
 
+**CBTNUGGETS CCNP**
+
+http://www46.zippyshare.com/v/YJgcnpi8/file.html
+
+http://www46.zippyshare.com/v/ItYHemPH/file.html
+
+http://www46.zippyshare.com/v/yH5AC77x/file.html
+
+http://www46.zippyshare.com/v/YTmQ7Uv0/file.html
+
+http://www46.zippyshare.com/v/jdedu3Z4/file.html
+
+http://www46.zippyshare.com/v/moOfE4TL/file.html
+
+http://www46.zippyshare.com/v/wPv7aRfo/file.html
+
+http://www46.zippyshare.com/v/nZWkZ3IE/file.html
+
+http://www46.zippyshare.com/v/ZgyrFri3/file.html
+
+http://www46.zippyshare.com/v/EAR4bVFS/file.html
+
+http://www46.zippyshare.com/v/KhzaRChk/file.html
+
+http://www46.zippyshare.com/v/I5zXZSCW/file.html
+
+http://www46.zippyshare.com/v/l7j0135V/file.html
+
+http://www46.zippyshare.com/v/QZTsEu8s/file.html
+
+http://www46.zippyshare.com/v/8BertxND/file.html
+
+http://www46.zippyshare.com/v/8Lj8yqBB/file.html
+
+http://www46.zippyshare.com/v/drvHJQ9Y/file.html
+
+http://www46.zippyshare.com/v/HaWcgQXQ/file.html
+
+http://www46.zippyshare.com/v/Ik5VAa7r/file.html
+
+http://www46.zippyshare.com/v/8UZ3QTYF/file.html
+
+http://www46.zippyshare.com/v/yJaF8YPs/file.html
+
+http://www46.zippyshare.com/v/HEJt8zu8/file.html
+
+http://www46.zippyshare.com/v/rDaNUmxT/file.html
+
 
 **Todo para el RHCSA y Linux+**
 
