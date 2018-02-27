@@ -71,15 +71,14 @@ http://www18.zippyshare.com/v/zGPrjn4S/file.html
 
 **SUBNETTING VIDEOS**
 
-http://www109.zippyshare.com/v/MEayqsRl/file.html
+http://www46.zippyshare.com/v/hwxtdNMr/file.html
 
-http://www109.zippyshare.com/v/QBBAV7qa/file.html
+http://www46.zippyshare.com/v/lXxTXOmF/file.html
 
-http://www109.zippyshare.com/v/ZdGCDKak/file.html
+http://www46.zippyshare.com/v/JczAD1D0/file.html
 
-http://www109.zippyshare.com/v/nxW6Al3I/file.html
+http://www46.zippyshare.com/v/jrRLIxdK/file.html
 
-http://www109.zippyshare.com/v/5XKyA5np/file.html
 
 
 **ITPro.TV Cisco CCENT 100-105**
