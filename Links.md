@@ -682,6 +682,22 @@ http://www93.zippyshare.com/v/ZuP2x78q/file.html
 http://www93.zippyshare.com/v/H2XNwrIY/file.html
 
 
+**Todo para Linux**
+
+https://mega.nz/#F!wl5B3LjB!0pb5Y0GBEx4JMldnX08BEg
+
+https://mega.nz/#F!h8R2nKTa!vXOGWDH0NPrH3EU5iGl-tg
+
+https://mega.nz/#F!8wJj2IJQ!Os5wjm9msCTzi873dbh5JA
+
+https://mega.nz/#F!uOIlyaTL!QivUHGyIDlg08GAN4Rd2Cw
+
+https://mega.nz/#F!KCoRyKYb!C0mCvwKcB4QpqPK7LWa47g
+
+https://mega.nz/#F!v2oQ0CzK!z9JZA8VJUDoaWegXHB_aTw
+
+https://mega.nz/#F!KD5GHCDQ!2ZZwmzwp7T3peEsEedaevg
+
 **Guía Oficial Red Hat**
 
 http://www36.zippyshare.com/v/iehapDbt/file.html
