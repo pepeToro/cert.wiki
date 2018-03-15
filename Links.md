@@ -283,7 +283,8 @@ una vez instalado usen las imagenes que están acontinuación
 **GNS3 EQUIPADO**
 
 GNS3VMEQUIPADA.zip
-http://www108.zippyshare.com/v/zPlwDIso/file.html
+http://www99.zippyshare.com/v/l5MhxJ9S/file.html
+
 
 **EVE-NG EQUIPADO**
 
