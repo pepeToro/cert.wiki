@@ -363,7 +363,8 @@ Exam
 A Day-By-Day Review Guide for the 
 IINS 210-260 Certification Exam**
 
-http://www48.zippyshare.com/v/cdVk7yDL/file.html
+http://www24.zippyshare.com/v/Skxupb6x/file.html
+
 
 **CEH v9**
 
